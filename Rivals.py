@@ -140,6 +140,13 @@ def load_background():
         return bg_image_tk
     return None
 
+def get_canvas_width():
+    w = canvas.winfo_width()
+    return w if w > 100 else 620
+
+def get_canvas_height():
+    h = canvas.winfo_height()
+    return h if h > 100 else 470
 
 def sync_layout(event=None):
     cw = get_canvas_width()
